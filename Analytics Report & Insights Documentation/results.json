@@ -1,0 +1,166 @@
+{
+ "orders": 6000,
+ "revenue": 52154631.54000001,
+ "profit": 12486190.629999999,
+ "margin": 23.940712955519036,
+ "aov": 8692.438590000002,
+ "best_month": 12,
+ "worst_month": 1,
+ "q4_share": 35.58697849445108,
+ "category": {
+  "Beauty": {
+   "revenue": 3025185.33,
+   "profit": 1534999.85,
+   "orders": 1210,
+   "margin": 50.74,
+   "share": 5.8
+  },
+  "Clothing": {
+   "revenue": 7179631.07,
+   "profit": 2838438.21,
+   "orders": 1755,
+   "margin": 39.53,
+   "share": 13.77
+  },
+  "Electronics": {
+   "revenue": 30577822.51,
+   "profit": 4443799.04,
+   "orders": 1501,
+   "margin": 14.53,
+   "share": 58.63
+  },
+  "Home & Kitchen": {
+   "revenue": 11371992.63,
+   "profit": 3668953.53,
+   "orders": 1534,
+   "margin": 32.26,
+   "share": 21.8
+  }
+ },
+ "region": {
+  "East": {
+   "revenue": 11213836.5,
+   "profit": 2579646.03,
+   "orders": 1255,
+   "margin": 23.0,
+   "share": 21.5
+  },
+  "North": {
+   "revenue": 14573699.49,
+   "profit": 3495584.17,
+   "orders": 1681,
+   "margin": 23.99,
+   "share": 27.94
+  },
+  "South": {
+   "revenue": 12186526.6,
+   "profit": 2943123.35,
+   "orders": 1414,
+   "margin": 24.15,
+   "share": 23.37
+  },
+  "West": {
+   "revenue": 14180568.95,
+   "profit": 3467837.08,
+   "orders": 1650,
+   "margin": 24.45,
+   "share": 27.19
+  }
+ },
+ "channel": {
+  "Online": {
+   "revenue": 22839585.45,
+   "profit": 5570674.72,
+   "orders": 2657,
+   "margin": 24.39,
+   "share": 43.79
+  },
+  "Store": {
+   "revenue": 29315046.09,
+   "profit": 6915515.91,
+   "orders": 3343,
+   "margin": 23.59,
+   "share": 56.21
+  }
+ },
+ "discount": {
+  "No discount": {
+   "revenue": 17088001.58,
+   "profit": 5237002.98,
+   "orders": 1787,
+   "margin": 30.65,
+   "profit_per_order": 2930.61
+  },
+  "5-10%": {
+   "revenue": 21052365.63,
+   "profit": 5261975.46,
+   "orders": 2379,
+   "margin": 24.99,
+   "profit_per_order": 2211.84
+  },
+  "15-20%": {
+   "revenue": 12045695.37,
+   "profit": 1965784.8,
+   "orders": 1532,
+   "margin": 16.32,
+   "profit_per_order": 1283.15
+  },
+  "30%": {
+   "revenue": 1968568.96,
+   "profit": 21427.39,
+   "orders": 302,
+   "margin": 1.09,
+   "profit_per_order": 70.95
+  }
+ },
+ "monthly": {
+  "1": {
+   "revenue": 3012367.0,
+   "profit": 752493.0
+  },
+  "2": {
+   "revenue": 3259856.0,
+   "profit": 771956.0
+  },
+  "3": {
+   "revenue": 3969959.0,
+   "profit": 923019.0
+  },
+  "4": {
+   "revenue": 4112092.0,
+   "profit": 944595.0
+  },
+  "5": {
+   "revenue": 4239811.0,
+   "profit": 1023242.0
+  },
+  "6": {
+   "revenue": 3261974.0,
+   "profit": 817348.0
+  },
+  "7": {
+   "revenue": 3742620.0,
+   "profit": 840174.0
+  },
+  "8": {
+   "revenue": 3992318.0,
+   "profit": 988871.0
+  },
+  "9": {
+   "revenue": 4003377.0,
+   "profit": 991258.0
+  },
+  "10": {
+   "revenue": 5292169.0,
+   "profit": 1209889.0
+  },
+  "11": {
+   "revenue": 6279343.0,
+   "profit": 1529753.0
+  },
+  "12": {
+   "revenue": 6988745.0,
+   "profit": 1693594.0
+  }
+ }
+}
